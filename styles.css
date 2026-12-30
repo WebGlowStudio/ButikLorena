@@ -11,8 +11,8 @@
   --rose: #C98C9D;
   --rose-deep: #B57487;
   --line: #EBD0D9;
-  --serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
-  --sans: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --serif: 'Cormorant Garamond', serif;
+  --sans: 'Manrope', sans-serif;
   --radius: 22px;
   --shadow: 0 18px 40px -24px rgba(22, 22, 22, 0.28);
   --header-h: 76px;
@@ -32,7 +32,7 @@ body {
 img { max-width: 100%; height: auto; display: block; }
 a { color: inherit; }
 button { font: inherit; }
-h1, h2, h3 { font-family: var(--serif); font-weight: 600; color: var(--black); margin: 0; line-height: 1.08; letter-spacing: -0.005em; }
+h1, h2, h3 { font-family: var(--serif); font-variant-numeric: lining-nums; font-feature-settings: 'lnum' 1; font-weight: 600; color: var(--black); margin: 0; line-height: 1.08; letter-spacing: -0.005em; }
 h1 { font-size: clamp(2.6rem, 5.2vw, 4.6rem); }
 h2 { font-size: clamp(2.1rem, 3.6vw, 3.1rem); }
 h3 { font-size: 1.65rem; }
@@ -90,7 +90,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 .header-inner { height: var(--header-h); display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .wordmark { text-decoration: none; display: flex; flex-direction: column; line-height: 1; }
-.wordmark-main { font-family: var(--serif); font-weight: 600; font-size: 1.55rem; letter-spacing: 0.14em; color: var(--black); }
+.wordmark-main { font-family: var(--serif); font-variant-numeric: lining-nums; font-feature-settings: 'lnum' 1; font-weight: 600; font-size: 1.55rem; letter-spacing: 0.14em; color: var(--black); }
 .wordmark-sub { font-size: 0.68rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); margin-top: 6px; }
 .nav { display: flex; align-items: center; gap: 28px; }
 .nav a { text-decoration: none; font-size: 0.93rem; font-weight: 500; color: var(--black); padding: 6px 0; border-bottom: 1.5px solid transparent; }
@@ -109,13 +109,17 @@ ul { margin: 0; padding: 0; list-style: none; }
 /* Hero */
 .hero { background: linear-gradient(180deg, var(--blush) 0%, var(--white) 100%); padding: 64px 0 80px; }
 .hero-grid { display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 64px; align-items: center; }
-.hero-copy { padding: 12px 0; }
+.hero-copy { padding: 12px 0; text-align: center; display: flex; flex-direction: column; align-items: center; }
+.hero-sub { margin-inline: auto; }
+.hero-ctas { justify-content: center; }
+.hero-points { justify-content: center; }
+.hero-points li { align-items: center; text-align: center; }
 .hero h1 { margin-bottom: 22px; }
 .hero-sub { font-size: 1.12rem; color: var(--muted); max-width: 540px; }
 .hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 34px; }
 .hero-points { display: flex; gap: 14px; margin-top: 44px; flex-wrap: wrap; }
 .hero-points li { background: var(--white); border: 1px solid var(--line); border-radius: 16px; padding: 12px 20px; min-width: 120px; display: flex; flex-direction: column; }
-.hero-points strong { font-family: var(--serif); font-size: 1.5rem; font-weight: 600; color: var(--black); line-height: 1.1; }
+.hero-points strong { font-family: var(--serif); font-variant-numeric: lining-nums; font-feature-settings: 'lnum' 1; font-size: 1.5rem; font-weight: 600; color: var(--black); line-height: 1.1; }
 .hero-points span { font-size: 0.82rem; color: var(--muted); }
 .hero-media { position: relative; }
 .hero-media img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 18%; border-radius: 240px 240px var(--radius) var(--radius); box-shadow: var(--shadow); }
@@ -205,7 +209,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 /* Footer */
 .site-footer { border-top: 1px solid var(--line); padding: 28px 0; background: var(--white); }
 .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; font-size: 0.9rem; color: var(--muted); }
-.footer-brand { font-family: var(--serif); font-weight: 600; letter-spacing: 0.14em; font-size: 1.2rem; color: var(--black); }
+.footer-brand { font-family: var(--serif); font-variant-numeric: lining-nums; font-feature-settings: 'lnum' 1; font-weight: 600; letter-spacing: 0.14em; font-size: 1.2rem; color: var(--black); }
 
 /* Modal */
 .modal { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; padding: 20px; }
